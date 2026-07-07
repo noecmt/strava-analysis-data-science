@@ -1,0 +1,21 @@
+# ── Secrets — NE JAMAIS COMMITER ──────────────────────
+.env
+config/.strava_token_cache.json
+
+# ── Données (volumineuses, regénérables via l'ETL) ────
+data/raw/
+data/processed/
+models/*.pkl
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ── OS / IDE ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
